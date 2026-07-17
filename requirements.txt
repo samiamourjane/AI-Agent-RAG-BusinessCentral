@@ -1,0 +1,40 @@
+langchain
+langgraph
+langchain-community
+langchain-openai
+langchain-huggingface
+chromadb
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers
+
+-------------------------------------------------
+
+Les 10 questions simples
+
+What is Business Central?
+What is the purpose of Business Central?
+Who is Business Central designed for?
+What modules are included in Business Central?
+Can Business Central manage finance?
+Can Business Central manage inventory?
+What is warehouse management?
+What is manufacturing in Business Central?
+Can Business Central be customized?
+Does Business Central integrate with Microsoft products?
+
+-----------------------------------------------------------------
+
+Les 10 questions complexes :
+
+How does Business Central improve collaboration across departments?
+Explain the main business processes managed by Business Central.
+What are the advantages of customizing Business Central?
+How can Business Central support a manufacturing company?
+Explain how inventory and warehouse management work together.
+What are the benefits of integrating Business Central with Microsoft 365?
+Why is Business Central suitable for small and medium-sized businesses?
+Compare finance management and supply chain management in Business Central.
+How can Business Central improve decision-making?
+Explain the overall architecture and capabilities of Business Central
